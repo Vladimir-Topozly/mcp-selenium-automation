@@ -20,7 +20,7 @@ mcp-selenium-automation/
 │   ├── main/
 │   │   ├── java/
 │   │   │   └── com/
-│   │   │       └── ferrari/
+│   │   │       └── mcp/
 │   │   │           ├── config/
 │   │   │           │   ├── ConfigurationManager.java
 │   │   │           │   ├── DriverManager.java
@@ -42,7 +42,7 @@ mcp-selenium-automation/
 │   └── test/
 │       ├── java/
 │       │   └── com/
-│       │       └── ferrari/
+│       │       └── mcp/
 │       │           ├── hooks/
 │       │           │   └── TestHooks.java
 │       │           ├── runner/
@@ -53,7 +53,7 @@ mcp-selenium-automation/
 │       │               └── GoogleSearchResultsSteps.java
 │       └── resources/
 │           ├── features/
-│           │   └── ferrari_sf90_search.feature
+│           │   └── googel_search.feature
 │           └── testng.xml
 ```
 
