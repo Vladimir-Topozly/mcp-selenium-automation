@@ -1,0 +1,12 @@
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/constants/BrowserType.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/config/ConfigurationManager.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/pages/GoogleSearchResultsPage.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/utils/WaitUtils.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/config/GuiceModule.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/pages/GoogleHomePage.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/utils/PropertyReader.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/pages/BasePage.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/examples/FerrariTestExample.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/config/DriverManager.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/constants/TimeoutConstants.java
+/Users/volodymyr.topozly/Downloads/FerrariAutomation-main/FerrariAutomation/src/main/java/com/ferrari/pages/FerrariSF90Page.java
